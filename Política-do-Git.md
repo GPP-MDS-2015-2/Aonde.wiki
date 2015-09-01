@@ -1,0 +1,19 @@
+### Estruturação
+
+O repositório está dividido em 2 _branchs_ principais:
+* _master_
+* _devel_
+
+A _master_ será utilizada como _branch_ estável, todo código presente nela estará devidamente testado e finalizado.
+
+A _devel_ será utilizada para controle de entregas, cada iteração será desenvolvida dentro desta _branch_, e para cada funcionalidade deverá ser criada uma nova _branch_. Cada funcionadalidade concluída será fundida à _branch devel_. Ao término da iteração/_sprint_, caso seja declarada concluída, a _branch devel_ será fundida à _branch master_.
+
+### Esquemático Visual
+
+````
+master-------------------------------------O-----------------O  <- (código pronto e estável)
+  \                                       /                 /
+   devel---------------O-----------------O-----------------O    <- (iteração finalizada)
+     \                / \               / \               /
+      funcionalidade1    funcionadalide2   funcionalidade3      <- (funcionalidades)
+````
