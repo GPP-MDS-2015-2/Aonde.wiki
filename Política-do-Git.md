@@ -12,8 +12,8 @@ A _devel_ será utilizada para controle de entregas, cada iteração será desen
 
 ````
 master-------------------------------------O-----------------O  <- (código pronto e estável)
-  \                                       /                 /
-   devel---------------O-----------------O-----------------O    <- (iteração finalizada)
+  \                                       /                 /   <- (iteração finalizada)
+   devel---------------O-----------------O-----------------O    
      \                / \               / \               /
       funcionalidade1    funcionadalide2   funcionalidade3      <- (funcionalidades)
 ````
