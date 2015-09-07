@@ -8,7 +8,7 @@ A _master_ será utilizada como _branch_ estável, todo código presente nela es
 
 A _devel_ será utilizada para controle de entregas, cada iteração será desenvolvida dentro desta _branch_, e para cada funcionalidade deverá ser criada uma nova _branch_. Cada funcionadalidade concluída será integrada à _branch devel_. Ao término da iteração/_sprint_, caso seja declarada concluída, a _branch devel_ será integrada à _branch master_.
 
-Quando uma funcionalidade for concluída, a equipe de MDS deverá realizar um _pull___request_, a equipe de GPP deverá analisar e aceitar ou não, caso seja aceita a _branch_ será integrada à _branch devel_.
+Quando uma funcionalidade for concluída, a equipe de MDS deverá realizar um _pull_request_, a equipe de GPP deverá analisar e aceitar ou não, caso seja aceita a _branch_ será integrada à _branch devel_.
 
 ### Esquemático Visual
 
