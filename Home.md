@@ -1,6 +1,6 @@
 Bem Vindo!
 
-Aqui você poderá encontrar algumas diretrizes à respeito do projeto O Monitorador de Gastos.
+Aqui você poderá encontrar algumas diretrizes à respeito do projeto Aonde.
 
 Utilize o painel ao lado para navegar entre as páginas.
 
@@ -12,7 +12,7 @@ Utilize o painel ao lado para navegar entre as páginas.
 | --- | --- |
 | Attany Nathaly | [@Attany](https://github.com/Attany) |
 | Ebenezer Andrade | [@ebenezerandrade](https://github.com/ebenezerandrade) |
-| Eduardo Henrique | [@EduardoMoreira](https://github.com/EduardoMoreira) |
+| Eduardo Moreira | [@EduardoMoreira](https://github.com/EduardoMoreira) |
 | Gabriel dos Santos | [@gabrielssilva](https://github.com/gabrielssilva) |
 | Jonathan Nogueira | [@JonathanRufino](https://github.com/JonathanRufino) |
 | Arthur Temporim | [@arthurTemporim](https://github.com/arthurTemporim) |
