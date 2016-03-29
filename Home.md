@@ -25,6 +25,9 @@ Utilize o painel ao lado para navegar entre as páginas.
 ***
 
 ### Artefatos
+[Documento de visão](https://github.com/GPP-MDS-2015-2/Aonde/wiki/Documento-de-vis%C3%A3o)
+
+[Diagrama de caso de uso](https://github.com/GPP-MDS-2015-2/Aonde/wiki/Diagrama-de-caso-de-uso)
 
 [Folha de Estilo](https://github.com/GPP-MDS-2015-2/OMG/wiki/Folha-de-Estilo#identa%C3%A7%C3%A3o-e-espa%C3%A7amento)
 
