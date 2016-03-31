@@ -48,13 +48,29 @@ As restrições de arquitetura para a implementação desta aplicação são:
 
 O framework Rails é uma aplicação para desenvolvimento web, desenhada para que os projetos sejam elaborados facilmente, ou seja, que o programador escreva menos linhas de código para realizar as mesmas tarefas que outras linguagens fazem. O framework realiza a organização dos pacotes do projeto no padrão da arquitetura MVC, ele define a melhor forma de executar certas atividades, para que o desenvolvedor não tenha necessidade de preocupar-se com as configurações minuciosas do ambiente de desenvolvimento, produção e teste.
 
-4.                  Visão de Casos de Uso
+# 4. Visão de Casos de Uso
 
-[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]
+## 4.1 Atores
+### 4.1.1 Contribuinte brasileiro
+Este ator representa o usuário base do sistema que poderá utilizar todas as funcionalidades disponibilizadas pela aplicação.
+### 4.1.2 Sistema orçamentário
+É uma API que disponibiliza os dados sobre os orçamentos destinados aos órgãos públicos brasileiros.
+## 4.2 Casos de uso
+Foram priorizados três casos de uso para serem implementados e entregues na primeira Release. Estes foram selecionados com a intenção de disponibilizar ao usuário um pacote de funcionalidades significativas e coerentes na primeira entrega.
 
-4.1               Realizações de Casos de Uso
 
-[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]
+Segue uma breve descrição para os casos de uso priorizados.
+
+### 4.2.1 Listar órgãos
+Este caso é definido como a funcionalidade que permite apresentar ao contribuinte brasileiro uma lista dos órgãos públicos com algumas informações. O usuário poderá também alterar a forma de ordenação da lista, de acordo com o parâmetro que este escolher.
+
+### 4.2.2 Visualizar Gastos do órgão
+Este caso de uso é definido como a funcionalidade que permite ao contribuinte brasileiro, visualizar os gastos de um órgão público, com a possibilidade de selecionar um período de tempo específico para a exibição dos dados escolhidos pelo usuário. E isto possibilita acessar as informações dos programas, tipos de gastos e empresas do órgão público. e
+
+### 4.2.3 Compartilhar informações via Facebook
+Este caso de uso é definido como a funcionalidade que permite ao contribuinte brasileiro, compartilhar informações sobre cada órgão público. Este compartilhamento permite interação com outras pessoas via Facebook.
+
+## 4.3 Diagrama de caso de uso
 
 5.                  Visão Lógica
 
