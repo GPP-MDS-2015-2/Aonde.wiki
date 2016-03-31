@@ -6,6 +6,7 @@
 |----|------|--------|------|
 |12/09/15|0.1|Representação da arquitetura|Marcelo Ferreira|
 |13/09/15|0.2|Visão de caso de uso|Arthur Lacerda, Artur Bersan, Eduardo Nunes, João Busche, Marcelo Ferreira, Matheus Miranda|
+|29/08/15|0.3|Visão lógica|João Busche, Marcelo Ferreira, Matheus Miranda|
 
 # 1. Introdução
 ## 1.1 Finalidade
@@ -23,9 +24,17 @@ Este documento será apresentado da seguinte forma:
 * Visão Lógica
 
 
-2.Representação da Arquitetura
+# 2. Representação da Arquitetura
 
-[Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]
+O padrão de arquitetura utilizado neste projeto foi o Model-View-Controller (MVC). Este modelo divide o sistema em diferentes camadas sobrepostas, de forma que o usuário só terá interação com a camada View.
+
+**Model:** Esta camada representa os dados abstraídos do problema e possibilita o acesso a eles: leitura, escrita e validação, assim como pode implementar alguma regra de negócio.
+
+**View:** Camada responsável por exibir as informações, uma interface gráfica de interação com usuário, na qual não tem acesso aos códigos fontes da aplicação.
+
+**Controller:** Camada intermediária responsável por controlar o fluxo de informações entre as demais camadas. Ela controla a lógica em torno do Model, processa as requisições e transmite as respostas que foi processado para a camada View.
+
+representação da arquitetura
 
 3.                  Metas e Restrições de Arquitetura
 
