@@ -1,38 +1,29 @@
-Documento de Arquitetura de Software
+# Documento de Arquitetura de Software
 
-Histórico da Revisão
+## Histórico da Revisão
 
 |Data|Versão|Descrição|Autor|
 |----|------|--------|------|
 |12/09/15|0.1|Representação da arquitetura|Marcelo Ferreira|
+|13/09/15|0.2|Visão de caso de uso|Arthur Lacerda, Artur Bersan, Eduardo Nunes, João Busche, Marcelo Ferreira, Matheus Miranda|
 
-1.                  Introdução
+# 1. Introdução
+## 1.1 Finalidade
+Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao projeto.
 
-[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]
+## 1.2 Escopo
+O aplicativo web Aondê terá seu desenvolvimento inteiramente baseado na arquitetura proposta neste documento, que conterá sua representação e visões. Este documento visa manter um padrão, com a finalidade de prevenir conflitos e servir de base para a construção do código.
 
-1.1               Finalidade
+## 1.3 Visão Geral
+Este documento será apresentado da seguinte forma:
+* Introdução
+* Representação da Arquitetura
+* Metas e Restrições de Arquitetura
+* Visão de Casos de Uso
+* Visão Lógica
 
-Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
 
-[Esta seção define a finalidade do Documento de Arquitetura de Software, na documentação geral do projeto, e contém uma breve descrição da estrutura do documento. Os públicos específicos do documento devem ser identificados, com uma indicação de como devem usá-lo.]
-
-1.2               Escopo
-
-[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]
-
-1.3               Definições, Acrônimos e Abreviações
-
-[Esta subseção deve apresentar as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Documento de Arquitetura de Software.  Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
-
-1.4               Referências
-
-[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Documento de Arquitetura de Software. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]
-
-1.5               Visão Geral
-
-[Esta subseção deve descrever o conteúdo restante do Documento de Arquitetura de Software e explicar como o Documento de Arquitetura de Software está organizado.]
-
-2.                  Representação da Arquitetura
+2.Representação da Arquitetura
 
 [Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]
 
