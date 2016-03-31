@@ -36,9 +36,17 @@ O padrão de arquitetura utilizado neste projeto foi o Model-View-Controller (MV
 
 representação da arquitetura
 
-3.                  Metas e Restrições de Arquitetura
+# 3. Metas e Restrições de Arquitetura
 
-[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]
+As restrições de arquitetura para a implementação desta aplicação são:
+
+* A linguagem de programação utilizada Ruby v2.2.1p85 com utilização do framework Rails v4.2.3
+* Será utilizada uma base de dados relacional, MySQL para desenvolvimento, teste e produção
+* Necessário conexão com a internet para o acesso, por ser uma aplicação web
+* Aplicação disponível 24 horas por dia
+* Utilização de uma Application Programming Interface (API) orçamentaria externa, que necessita estar online
+
+O framework Rails é uma aplicação para desenvolvimento web, desenhada para que os projetos sejam elaborados facilmente, ou seja, que o programador escreva menos linhas de código para realizar as mesmas tarefas que outras linguagens fazem. O framework realiza a organização dos pacotes do projeto no padrão da arquitetura MVC, ele define a melhor forma de executar certas atividades, para que o desenvolvedor não tenha necessidade de preocupar-se com as configurações minuciosas do ambiente de desenvolvimento, produção e teste.
 
 4.                  Visão de Casos de Uso
 
