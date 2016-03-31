@@ -7,6 +7,9 @@
 |12/09/15|0.1|Representação da arquitetura|Marcelo Ferreira|
 |13/09/15|0.2|Visão de caso de uso|Arthur Lacerda, Artur Bersan, Eduardo Nunes, João Busche, Marcelo Ferreira, Matheus Miranda|
 |29/08/15|0.3|Visão lógica|João Busche, Marcelo Ferreira, Matheus Miranda|
+|03/09/15|1.0|Revisão do documento|Attany Nathaly, Marcelo Ferreira|
+|26/09/15|1.1|Revisão do documento: Diagrama de caso de uso atualizado|Attany Nathaly|
+|28/09/15|1.2|Revisão do documento: Diagramas de classe atualizados|Arthur Lacerda, Artur Bersan, Marcelo Ferreira, Matheus Miranda|
 
 # 1. Introdução
 ## 1.1 Finalidade
@@ -72,48 +75,31 @@ Este caso de uso é definido como a funcionalidade que permite ao contribuinte b
 
 ## 4.3 Diagrama de caso de uso
 
-5.                  Visão Lógica
+# 5. Visão Lógica
 
-[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]
+## 5.1 Visão Geral
+Neste projeto, para o desenvolvimento, é utilizado o Ruby on Rails. Este framework gera um tipo caracteristico de arquitetura e organização de pastas.
+Dentro do pacote app, é possível notar que é empregado o padrão MVC, sendo utilizados os pacotes model, view e controller. O pacote model, é composto pelas classes que possuem a função de modelagem dos dados. No pacote view, é onde estão as classes principais de interação com o usuário. Já no pacote controller, estão as classes que controlam o funcionamento geral da aplicação, como aplicação de regras de negócio, interação entre as classes da view e da model.
 
-5.1               Visão Geral
+* No pacote db, estão os pacotes e classes que possuem a função de criar as tabelas do banco de dados da aplicação. No pacote migrate estão as classes que funcionam como um modelo para as tabelas de armazenamento de informações.
 
-[Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.]
+* O pacote tests, contém um conjunto de classes para realizar testes unitários das classes do pacote controller, e garantir que estas cumprem o objetivo para que foram codificadas.
 
-5.2               Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+* O pacote config contém os arquivos responsáveis por configurar aspectos relevantes da aplicação nos seus diferentes estágios: produção, teste e desenvolvimento.
 
-[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.
+## 5.2 Pacote app
+Pacote responsável por todo código da aplicação, é composta pelos principais pacotes abaixo:
 
-Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]
+### 5.2.1 Model
+**Descrição:** Pacote que contém as classes responsáveis pelo controle de dados, responsável pela obtenção de dados e pela sua conversão. Inicialmente a model aparenta apenas ser as camadas de interação com o bancos de dados, porém eles representam os principais conceitos da implementação. No Rails as classes modelos contém as validações dos dados, e possuem associação com a classe ActiveRecord, que realiza a persistência dos dados.
 
-6.                  Visão de Processos
 
-[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]
+Diagrama de classes
 
-7.                  Visão de Implantação
 
-[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]
 
-8.                  Visão de Implementação
+### 5.2.2 View
+**Descrição:** Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote pode realizar algum processamento de dado no framework utilizado, mas não deve ser algo extremamente complexo, ou que realize acesso a base de dados. Para evitar carregar as páginas web com códigos, o framework permite a utilização de classes auxiliares no pacote Helpers para manter o padrão, mas a prática de utilizar estas deve ser evitada, pois o processamento ou acesso aos dados devem ser realizados em seus respectivos pacotes Controller e Model.
 
-[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]
-
-8.1               Visão Geral
-
-[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]
-
-8.2               Camadas
-
-[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]
-
-9.                  Visão de Dados (opcional)
-
-[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]
-
-10.             Tamanho e Desempenho
-
-[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]
-
-11.             Qualidade
-
-[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]
+### 5.2.3 Controller
+**Descrição:** Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes Model e View. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. Neste projeto, Aondê, o nome das classes controllers terão seus nomes pluralizado na ultima palavra e os métodos terão os mesmos nomes que as ações do arquivo de configuração routers de acordo com o padrão de desenvolvimento do framework Rails.
