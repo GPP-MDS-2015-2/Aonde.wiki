@@ -10,6 +10,7 @@
 |03/09/15|1.0|Revisão do documento|Attany Nathaly, Marcelo Ferreira|
 |26/09/15|1.1|Revisão do documento: Diagrama de caso de uso atualizado|Attany Nathaly|
 |28/09/15|1.2|Revisão do documento: Diagramas de classe atualizados|Arthur Lacerda, Artur Bersan, Marcelo Ferreira, Matheus Miranda|
+|01/10/15|1.3|Revisão do documento: Diagrama de classes, visão lógica|Arthur Lacerda, Marcelo Ferreira|
 
 # 1. Introdução
 ## 1.1 Finalidade
@@ -37,7 +38,8 @@ O padrão de arquitetura utilizado neste projeto foi o Model-View-Controller (MV
 
 **Controller:** Camada intermediária responsável por controlar o fluxo de informações entre as demais camadas. Ela controla a lógica em torno do Model, processa as requisições e transmite as respostas que foi processado para a camada View.
 
-representação da arquitetura
+Representação da arquitetura<br>
+![](http://lappis.unb.br/redmine/attachments/download/2843/imagem.png)
 
 # 3. Metas e Restrições de Arquitetura
 
@@ -74,11 +76,12 @@ Este caso de uso é definido como a funcionalidade que permite ao contribuinte b
 Este caso de uso é definido como a funcionalidade que permite ao contribuinte brasileiro, compartilhar informações sobre cada órgão público. Este compartilhamento permite interação com outras pessoas via Facebook.
 
 ## 4.3 Diagrama de caso de uso
-
+![](http://lappis.unb.br/redmine/attachments/download/2757/UC_OMG_V0.8.png)
 # 5. Visão Lógica
 
 ## 5.1 Visão Geral
 Neste projeto, para o desenvolvimento, é utilizado o Ruby on Rails. Este framework gera um tipo caracteristico de arquitetura e organização de pastas.
+![](http://lappis.unb.br/redmine/attachments/download/2484/imagem2.png)
 Dentro do pacote app, é possível notar que é empregado o padrão MVC, sendo utilizados os pacotes model, view e controller. O pacote model, é composto pelas classes que possuem a função de modelagem dos dados. No pacote view, é onde estão as classes principais de interação com o usuário. Já no pacote controller, estão as classes que controlam o funcionamento geral da aplicação, como aplicação de regras de negócio, interação entre as classes da view e da model.
 
 * No pacote db, estão os pacotes e classes que possuem a função de criar as tabelas do banco de dados da aplicação. No pacote migrate estão as classes que funcionam como um modelo para as tabelas de armazenamento de informações.
@@ -94,12 +97,13 @@ Pacote responsável por todo código da aplicação, é composta pelos principai
 **Descrição:** Pacote que contém as classes responsáveis pelo controle de dados, responsável pela obtenção de dados e pela sua conversão. Inicialmente a model aparenta apenas ser as camadas de interação com o bancos de dados, porém eles representam os principais conceitos da implementação. No Rails as classes modelos contém as validações dos dados, e possuem associação com a classe ActiveRecord, que realiza a persistência dos dados.
 
 
-Diagrama de classes
+Diagrama de classes<br>
 
-
+![](http://lappis.unb.br/redmine/attachments/download/2796/Model-v1.3.jpg)
 
 ### 5.2.2 View
 **Descrição:** Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote pode realizar algum processamento de dado no framework utilizado, mas não deve ser algo extremamente complexo, ou que realize acesso a base de dados. Para evitar carregar as páginas web com códigos, o framework permite a utilização de classes auxiliares no pacote Helpers para manter o padrão, mas a prática de utilizar estas deve ser evitada, pois o processamento ou acesso aos dados devem ser realizados em seus respectivos pacotes Controller e Model.
 
 ### 5.2.3 Controller
 **Descrição:** Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes Model e View. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. Neste projeto, Aondê, o nome das classes controllers terão seus nomes pluralizado na ultima palavra e os métodos terão os mesmos nomes que as ações do arquivo de configuração routers de acordo com o padrão de desenvolvimento do framework Rails.
+![](http://lappis.unb.br/redmine/attachments/download/2847/controller-v1.3.jpg)
